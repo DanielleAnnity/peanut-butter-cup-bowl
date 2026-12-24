@@ -1,4 +1,4 @@
-"""Write the chosen snack recipe as exact UTF-8 bytes."""
+"""Validate the 35g protein taco bowl and write its exact UTF-8 text."""
 
 import os
 from pathlib import Path
@@ -6,17 +6,18 @@ import re
 
 
 RECIPE = (
-    "Peanut-butter-cup bowl: swirl 2 tbsp peanut butter and honey into "
-    "1 cup cold Greek yogurt, pour on melted chocolate, rest 2 min till "
-    "it cracks, add salted peanuts. 30g protein."
+    "Cheesy taco bowl: soft-scramble 3 eggs in butter with sharp cheddar, "
+    "pile onto hot black beans, spoon on cold salsa, crush salty tortilla "
+    "chips on top, squeeze lime. 35g protein."
 )
 DEFAULT_OUTPUT_DIR = "/output"
 OUTPUT_FILENAME = "entry.txt"
 MAX_CHARACTERS = 180
 PROTEIN_GRAMS = {
-    "Greek yogurt": 21,
-    "peanut butter": 7,
-    "salted peanuts": 2,
+    "3 eggs": 19,
+    "sharp cheddar": 7,  # 1 oz
+    "black beans": 7,  # Half a cup
+    "tortilla chips": 2,  # 1 oz
 }
 
 
